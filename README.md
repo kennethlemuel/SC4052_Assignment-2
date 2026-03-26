@@ -83,69 +83,6 @@ project_root/
       json/
 ```
 
-## File-Depth Overview
-
-### Root files
-
-- `README.md`
-  - explains what the assignment project does, how to set it up, and which datasets are used
-- `requirements.txt`
-  - lists the Python packages required to run the code
-- `.gitignore`
-  - excludes local caches, datasets, and generated outputs from Git
-
-### Source code: `src/pagerank/`
-
-- `__init__.py`
-  - exposes the main package functions and classes
-- `io_utils.py`
-  - loads edge-list datasets and saves CSV/JSON outputs
-- `graph_builder.py`
-  - builds sparse graph structures, handles node indexing, and defines toy graphs
-- `pagerank_iterative.py`
-  - implements custom sparse power-iteration PageRank
-- `pagerank_closed_form.py`
-  - computes PageRank using the analytical linear-system form
-- `pagerank_analysis.py`
-  - compares solvers, runs `p` sweeps, and computes rank-stability metrics
-- `crawler_priority.py`
-  - implements the AI crawler prioritization extension
-- `visualization.py`
-  - generates convergence plots, `p`-sweep plots, top-node charts, and runtime charts
-- `utils.py`
-  - shared helpers for normalization, outputs, top-k tables, and result containers
-
-### Scripts: `scripts/`
-
-- `run_toy_examples.py`
-  - runs toy-graph experiments to show how PageRank changes with `p`
-- `run_dataset_experiments.py`
-  - runs large-scale experiments on datasets such as `web-Google_10k.txt`
-- `run_p_sweep.py`
-  - runs a standalone `p`-sensitivity analysis on a toy graph or dataset
-- `run_crawler_demo.py`
-  - runs the AI crawler prioritization demo
-
-### Tests: `tests/`
-
-- `test_small_graphs.py`
-  - checks that PageRank is a valid probability distribution and respects graph symmetry
-- `test_dangling_nodes.py`
-  - checks dangling-node handling and high-`p` behavior
-- `test_closed_form_vs_iterative.py`
-  - checks that iterative and closed-form solutions match on small graphs
-
-### Data and outputs
-
-- `data/`
-  - place datasets here
-- `outputs/figures/`
-  - generated plots
-- `outputs/tables/`
-  - generated CSV tables
-- `outputs/json/`
-  - generated JSON summaries
-
 ## Setup
 
 Python 3.11+ is recommended, but the project also runs on the current local Python setup used during development.
