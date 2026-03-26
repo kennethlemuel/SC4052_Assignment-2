@@ -12,3 +12,5 @@ data/*.zip
 outputs/figures/*.png
 outputs/tables/*.csv
 outputs/json/*.json
+
+__MACOSX/
