@@ -1,0 +1,14 @@
+.DS_Store
+.pytest_cache/
+.mpl-cache/
+__pycache__/
+*.pyc
+.venv/
+
+data/*.txt
+data/*.gz
+data/*.zip
+
+outputs/figures/*.png
+outputs/tables/*.csv
+outputs/json/*.json
